@@ -3,7 +3,6 @@ pragma solidity ^0.8.28;
 
 interface IERC1155 {
     function mint(address to, uint256 tokenId, uint256 amount, string memory tokenURI) external;
-    function mintBatch(address to, uint256[] memory tokenIds, uint256[] memory amounts, string[] memory tokenURIs) external;
     function safeTransferFrom(address _from,address _to,uint256 _value, bytes calldata _data) external;
     function safeBatchTransferFrom(address _from,address _to,uint256[] calldata _value, bytes calldata _data) external;
     function balanceOf(address _owner, uint256 _id) external view returns(uint256);
